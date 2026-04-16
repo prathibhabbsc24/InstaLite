@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.instalite.app-mergeDebugResources-44:/values-h550dp-port-v13/values-h550dp-port-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Prathibha\\.gradle\\caches\\9.0.0\\transforms\\2a9982f8c78ff1f05c3d51d198043e25\\transformed\\material-1.13.0\\res\\values-h550dp-port-v13\\values-h550dp-port-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "64",
+                        "endOffsets": "115"
+                    }
+                }
+            ]
+        }
+    ]
+}
